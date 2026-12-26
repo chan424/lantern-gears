@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lantern Gears</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Lantern Gears</h1>
+    <p>Build a gear train. Turn the driver. Watch the ratios and directions.</p>
+  </header>
+  <main>
+    <section class="panel controls">
+      <h2>Train</h2>
+      <div class="row">
+        <button id="add">Add gear</button>
+        <button id="remove" class="secondary">Remove last</button>
+      </div>
+      <div class="gear-list" id="list"></div>
+      <label for="speed">Driver speed <span id="speedVal">0</span> rpm</label>
+      <input type="range" id="speed" min="0" max="60" value="12" />
+      <div class="row">
+        <button id="reset" class="secondary">Simple pair</button>
+        <button id="save" class="secondary">Save setup</button>
+      </div>
+      <div class="readout" id="readout"></div>
+    </section>
+    <section class="panel stage">
+      <canvas id="stage" width="720" height="420"></canvas>
+      <div class="hint">Gears mesh in sequence. Odd gears turn the same way as the driver; even gears turn opposite.</div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
